@@ -1065,7 +1065,7 @@ function atualizarRanking(
             )
             .slice(
                 0,
-                10
+                15
             );
 
 
@@ -1277,7 +1277,7 @@ function preencherPodium(
 
 
 // =========================================================
-// TOP 10
+// TOP 15
 // =========================================================
 
 function atualizarTabela(
