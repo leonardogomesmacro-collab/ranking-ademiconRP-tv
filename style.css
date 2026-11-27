@@ -1124,7 +1124,7 @@ body {
 
 
 /* =========================================================
-   RANKING TOP 10 — V4
+   RANKING TOP 15 — V5
    ========================================================= */
 
 .ranking {
@@ -1170,7 +1170,7 @@ body {
    ========================================================= */
 
 .ranking-header {
-    height: 46px;
+    height: 40px;
 
     padding:
         0
@@ -1194,11 +1194,11 @@ body {
 
 
 /* =========================================================
-   LINHAS DO TOP 10
+   LINHAS DO TOP 15
    ========================================================= */
 
 .ranking-row {
-    height: 40px;
+    height: 26px;
 
     padding:
         0
@@ -1252,7 +1252,7 @@ body {
 .ranking-row .position {
     color: #fff;
 
-    font-size: 15px;
+    font-size: 12px;
 
     font-weight: 800;
 
@@ -1273,7 +1273,7 @@ body {
 
     color: #eee;
 
-    font-size: 14px;
+    font-size: 12px;
 
     font-weight: 600;
 
@@ -1284,7 +1284,7 @@ body {
 .ranking-row:first-child .ranking-name {
     color: #fff;
 
-    font-size: 14px;
+    font-size: 12px;
 
     font-weight: 800;
 }
@@ -1299,7 +1299,7 @@ body {
 
     color: #ff0000;
 
-    font-size: 14px;
+    font-size: 12px;
 
     font-weight: 900;
 
@@ -1686,7 +1686,7 @@ body {
 
 
     /* =====================================================
-       TOP 10 — MANTÉM A LEITURA GRANDE
+       TOP 15 — AJUSTE PARA 15 POSIÇÕES
        ===================================================== */
 
     .ranking-header,
@@ -1699,30 +1699,30 @@ body {
 
 
     .ranking-header {
-        height: 44px;
+        height: 36px;
 
-        font-size: 15px;
+        font-size: 13px;
     }
 
 
     .ranking-row {
-        height: 39px;
+        height: 25px;
     }
 
 
     .ranking-row .position {
-        font-size: 14px;
+        font-size: 12px;
     }
 
 
     .ranking-name,
     .ranking-row:first-child .ranking-name {
-        font-size: 13px;
+        font-size: 11px;
     }
 
 
     .ranking-value {
-        font-size: 13px;
+        font-size: 11px;
     }
 
 
@@ -1937,7 +1937,7 @@ body {
 
 
     /* =====================================================
-       TOP 10 — VERSÃO MENOR PARA TELAS REDUZIDAS
+       TOP 15 — VERSÃO COMPACTA PARA TELAS REDUZIDAS
        ===================================================== */
 
     .ranking-header,
@@ -1950,30 +1950,30 @@ body {
 
 
     .ranking-header {
-        height: 42px;
+        height: 34px;
 
-        font-size: 14px;
+        font-size: 12px;
     }
 
 
     .ranking-row {
-        height: 37px;
+        height: 23px;
     }
 
 
     .ranking-row .position {
-        font-size: 13px;
+        font-size: 11px;
     }
 
 
     .ranking-name,
     .ranking-row:first-child .ranking-name {
-        font-size: 12px;
+        font-size: 10px;
     }
 
 
     .ranking-value {
-        font-size: 12px;
+        font-size: 10px;
     }
 
 }
